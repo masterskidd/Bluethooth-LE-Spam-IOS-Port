@@ -1,0 +1,3 @@
+version: 1
+bundleID: de.simon.dankelmann.bluetoothlespam
+infoPath: Resources/Info.plist
